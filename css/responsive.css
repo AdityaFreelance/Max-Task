@@ -1,0 +1,198 @@
+@media screen and (max-width:1200px) {
+    .awards-heading {
+        padding: 15px 18px;
+        border-radius: 5px 5px 0px 0px;
+        border-bottom: 1px solid #8FC7FF;
+    }
+
+    .excellence-wrapper {
+        padding-block: 35px;
+    }
+
+    .wrapper-heading h1 {
+        font-size: 26px;
+        line-height: 35px;
+        margin-bottom: 30px;
+    }
+
+    .excellence-tabs ul.nav>li button.active {
+        font-size: 21px;
+    }
+
+    .excellence-tabs ul.nav>li button {
+        padding-block: 9px;
+        font-size: 18px;
+    }
+
+    .excellence-tabs {
+        margin-bottom: 35px;
+    }
+
+    .awards-heading h2 {
+        font-size: 20px;
+        gap: 0px 15px;
+    }
+
+    span.awards-heading-icon {
+        height: 20px;
+    }
+
+    .awards-content {
+        padding: 20px 15px;
+    }
+
+    .awards-item-box h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .awards-item-box p {
+        font-size: 17px;
+    }
+
+    .accordion-item button span.accordion-button-icon {
+        width: 60px;
+        height: 60px;
+    }
+
+    .accordion-item button {
+        border-radius: 50px;
+        padding: 5px 35px 5px 5px;
+        gap: 0px 25px;
+        font-size: 20px;
+    }
+
+    .accreditation-body ul li p {
+        font-size: 20px;
+    }
+
+    .accreditation-body ul li+li {
+        margin-top: 15px;
+    }
+
+    .accreditation-body ul {
+        padding-left: 50px;
+    }
+
+    .accordion-item button::after {
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width:1024px) {
+    .container {
+        max-width: 100%;
+        padding-inline: 20px;
+    }
+
+    .excellence-tabs ul.nav>li button.active {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width:676px) {
+    .accreditation-body ul {
+        padding-left: 40px;
+    }
+
+    .accreditation-body ul li p {
+        font-size: 17px;
+    }
+
+    .accordion-body {
+        padding-top: 5px;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .excellence-wrapper {
+        padding-block: 30px;
+    }
+
+    .excellence-tabs ul.nav>li button {
+        padding-block: 9px;
+        font-size: 14px;
+    }
+
+    .wrapper-heading h1 {
+        font-size: 26px;
+        line-height: 35px;
+        margin-bottom: 25px;
+    }
+
+    .excellence-tabs ul.nav>li button.active {
+        font-size: 16px;
+    }
+
+    span.awards-heading-icon {
+        display: none;
+    }
+
+    .awards-content ul li.awards-items+li.awards-items {
+        margin-top: 30px;
+    }
+
+}
+
+@media screen and (max-width:475px) {
+    .awards-heading h2 {
+        font-size: 18px;
+        gap: 0px 15px;
+    }
+
+    .awards-heading {
+        padding: 14px 22px;
+        border-radius: 5px 5px 0px 0px;
+        border-bottom: 1px solid #8FC7FF;
+    }
+
+    .awards-item-box h3 {
+        font-size: 16px;
+        margin-bottom: 5px;
+    }
+
+    .awards-item-box p {
+        font-size: 12px;
+    }
+
+    .awards-content ul li.awards-items+li.awards-items {
+        margin-top: 18px;
+    }
+
+    .awards-btn-box .custom-btn {
+        font-size: 14px;
+    }
+
+    .awards-btn-box {
+        padding-block: 7px;
+        border-radius: 0px 0px 6px 6px;
+    }
+
+
+
+    .accordion-item button {
+        border-radius: 40px;
+        padding: 5px 5px 5px 5px;
+        gap: 0px 0px;
+        font-size: 16px;
+    }
+
+    .accordion-item button::after {
+        font-size: 17px;
+        margin-left: 0px;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        right: 4px;
+    }
+
+    .accordion-item button span.accordion-button-icon {
+        width: 40px;
+        height: 40px;
+        margin-right: 14px;
+    }
+
+    .accreditation-body ul {
+        padding-left: 18px;
+    }
+}

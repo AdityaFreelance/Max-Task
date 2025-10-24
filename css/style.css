@@ -1,0 +1,434 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-thin.otf');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-thinit.otf');
+    font-weight: 100;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-light.otf');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-lightit.otf');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-regular.otf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-regularit.otf');
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-medium.otf');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-mediumit.otf');
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-semibold.otf');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-semiboldit.otf');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-bold.otf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-boldit.otf');
+    font-weight: 700;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-extrabold.otf');
+    font-weight: 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-extraboldit.otf');
+    font-weight: 800;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-black.otf');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Proxima Nova';
+    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-blackit.otf');
+    font-weight: 900;
+    font-style: italic;
+}
+
+
+
+
+body {
+    font-family: 'Proxima Nova';
+    font-weight: 400;
+    color: #063875;
+    font-size: 18px;
+    background-color: #fff;
+}
+
+a {
+    text-decoration: none;
+}
+
+.btn:focus,
+button:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.container {
+    max-width: 88%;
+    /* 1275/1440 */
+    padding-inline: 15px;
+}
+
+/* excellence-wrapper Css Start */
+.excellence-wrapper {
+    padding-block: 40px;
+}
+
+.wrapper-heading h1 {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 38px;
+    border-bottom: 1px solid #CCCCCC;
+    margin-bottom: 35px;
+}
+
+.wrapper-heading h1 span {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.wrapper-heading h1 span::after {
+    content: "";
+    width: 100%;
+    height: 3px;
+    background-color: #003A70;
+    position: absolute;
+    bottom: -1px;
+    left: 0px;
+    z-index: 9;
+}
+
+.excellence-tabs ul.nav {
+    border: 0px !important;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.excellence-tabs ul.nav>li {
+    width: 50%;
+    flex: 0 0 auto;
+}
+
+.excellence-tabs ul.nav>li button {
+    border: 0px !important;
+    padding-block: 9px;
+    background-color: #EFEFEF;
+    width: 100%;
+    border-radius: 5px 5px 5px 5px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: normal;
+    margin-bottom: 0px;
+    text-transform: capitalize;
+    color: #063875;
+}
+
+
+.excellence-tabs ul.nav>li button.active {
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.25);
+    background: #063875;
+    color: #fff;
+    font-weight: 600;
+    font-size: 24px;
+}
+
+.excellence-tabs {
+    margin-bottom: 40px;
+}
+
+.awards-heading {
+    background: #EDF4FC;
+    padding: 19px 22px;
+    border-radius: 6px 6px 0px 0px;
+    border-bottom: 1px solid #8FC7FF;
+}
+
+.awards-heading h2 {
+    margin-bottom: 0px;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: normal;
+    display: inline-flex;
+    gap: 0px 17px;
+    align-items: center;
+}
+
+span.awards-heading-icon {
+    display: inline-flex;
+    align-items: center;
+    height: 24px;
+}
+
+span.awards-heading-icon img {
+    height: 100%;
+}
+
+.awards-content {
+    padding: 27px 19px;
+    background: #F7FBFE;
+}
+
+.awards-content ul {
+    margin: 0px;
+    position: relative;
+}
+
+.awards-content ul::before {
+    content: "";
+    width: 2px;
+    background: #E5F2FF;
+    height: 100%;
+    display: inline-block;
+    position: absolute;
+    top: 12px;
+    left: 9px;
+}
+
+.awards-content ul li+li {
+    margin-top: 38px;
+}
+
+.awards-content ul li::before {
+    content: "";
+    width: 19px;
+    height: 19px;
+    display: inline-block;
+    background-image: url(../images/plus-icon.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 19px 19px;
+    position: absolute;
+    top: 7px;
+    left: 0px;
+}
+
+.awards-content ul li.awards-items {
+    display: flex;
+    width: 100%;
+    align-items: flex-start;
+    position: relative;
+    padding-left: 40px;
+}
+
+.awards-content ul li.awards-items+li.awards-items {
+    margin-top: 40px;
+}
+
+.awards-item-box h3 {
+    font-weight: 500;
+    font-size: 22px;
+    line-height: normal;
+    color: #063875;
+    margin-bottom: 16px;
+}
+
+.awards-item-box p {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: normal;
+    color: #00B5AD;
+    margin-bottom: 0px;
+}
+
+.awards-btn-box {
+    background-color: #E0EDFA;
+    padding-block: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0px 0px 6px 6px;
+}
+
+.awards-btn-box .custom-btn {
+    font-weight: 400;
+    font-size: 16px;
+    color: #063875;
+    text-transform: capitalize;
+}
+
+.awards-col-cover {
+    box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.awards-col+.awards-col {
+    margin-top: 20px;
+}
+
+.awards-content ul li {
+    overflow: hidden;
+    transition: max-height 0.5s ease-in-out, padding-top 0.5s ease-in-out, margin-top 0.5s ease-in-out;
+}
+
+.awards-item-hidden {
+    max-height: 0;
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+.accordion-item button {
+    border-radius: 50px;
+    padding: 5px 50px 5px 5px;
+    display: flex;
+    align-items: center;
+    gap: 0px 30px;
+    color: #063875;
+    font-weight: 600;
+    font-size: 23px;
+    line-height: normal;
+}
+
+.accordion-item button.accordion-button.collapsed {
+    background-color: #EAF3FC;
+}
+
+.accordion-item button.accordion-button {
+    background-color: #fff;
+    border: 0px;
+    box-shadow: none !important;
+}
+
+.accordion-item button:focus {
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.accreditation-tab-content .accordion-item+.accordion-item {
+    margin-top: 18px;
+}
+
+.accreditation-tab-content .accordion-item {
+    border: 0px !important;
+    box-shadow: 0px 2px 4px 0px #00000040;
+    border-radius: 50px;
+}
+
+.accordion-item button span.accordion-button-icon {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.accordion-item button span.accordion-button-icon img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.accordion-item button::after {
+    content: "\f107";
+    background-image: none !important;
+    font-weight: 900 !important;
+    font-family: "Font Awesome 7 Free";
+    display: inline-block;
+    font-size: 19px;
+}
+
+.accreditation-body ul {
+    margin-bottom: 0px;
+    color: #CFCFCF;
+    padding-left: 65px;
+}
+
+.accreditation-body ul li p {
+    font-weight: 500;
+    font-size: 22px;
+    margin-bottom: 0px;
+    line-height: normal;
+    color: #686868 !important;
+}
+
+.accreditation-body ul li+li {
+    margin-top: 18px;
+}
+
+/* .accordion-item:has(.collapse.show), .accordion-item:has(.collapsing) {
+    border-radius: 10px;
+    padding: 18px 0px 30px 14px;
+}
+.accordion-item:has(.accordion-collapse.collapse){
+    padding: 0px !important;
+    borde
+} */
+ .accordion-item:has(.collapse.show), .accordion-item:has(.collapsing){
+    border-radius: 10px;
+ }
