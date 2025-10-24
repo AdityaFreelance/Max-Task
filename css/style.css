@@ -6,115 +6,70 @@
 
 @font-face {
     font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-thin.otf');
+    src: url('https://github.com/AdityaFreelance/Max-Task/blob/main/Font/Proxima-Nova/Fontspring-DEMO-proximanova-thin.otf');
     font-weight: 100;
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-thinit.otf');
-    font-weight: 100;
-    font-style: italic;
-}
 
 @font-face {
     font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-light.otf');
+    src: url('https://github.com/AdityaFreelance/Max-Task/blob/main/Font/Proxima-Nova/Fontspring-DEMO-proximanova-light.otf');
     font-weight: 300;
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-lightit.otf');
-    font-weight: 300;
-    font-style: italic;
-}
 
 @font-face {
     font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-regular.otf');
+    src: url('https://github.com/AdityaFreelance/Max-Task/blob/main/Font/Proxima-Nova/Fontspring-DEMO-proximanova-regular.otf');
     font-weight: 400;
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-regularit.otf');
-    font-weight: 400;
-    font-style: italic;
-}
+
 
 @font-face {
     font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-medium.otf');
+    src: url('https://github.com/AdityaFreelance/Max-Task/blob/main/Font/Proxima-Nova/Fontspring-DEMO-proximanova-medium.otf');
     font-weight: 500;
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-mediumit.otf');
-    font-weight: 500;
-    font-style: italic;
-}
 
 @font-face {
     font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-semibold.otf');
+    src: url('https://github.com/AdityaFreelance/Max-Task/blob/main/Font/Proxima-Nova/Fontspring-DEMO-proximanova-semibold.otf');
     font-weight: 600;
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-semiboldit.otf');
-    font-weight: 600;
-    font-style: italic;
-}
 
 @font-face {
     font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-bold.otf');
+    src: url('https://github.com/AdityaFreelance/Max-Task/blob/main/Font/Proxima-Nova/Fontspring-DEMO-proximanova-bold.otf');
     font-weight: 700;
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-boldit.otf');
-    font-weight: 700;
-    font-style: italic;
-}
+
 
 @font-face {
     font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-extrabold.otf');
+    src: url('https://github.com/AdityaFreelance/Max-Task/blob/main/Font/Proxima-Nova/Fontspring-DEMO-proximanova-extrabold.otf');
     font-weight: 800;
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-extraboldit.otf');
-    font-weight: 800;
-    font-style: italic;
-}
+
 
 @font-face {
     font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-black.otf');
+    src: url('https://github.com/AdityaFreelance/Max-Task/blob/main/Font/Proxima-Nova/Fontspring-DEMO-proximanova-black.otf');
     font-weight: 900;
     font-style: normal;
 }
 
-@font-face {
-    font-family: 'Proxima Nova';
-    src: url('../font/Proxima-Nova/Fontspring-DEMO-proximanova-blackit.otf');
-    font-weight: 900;
-    font-style: italic;
-}
 
 
 
